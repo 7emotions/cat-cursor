@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Cat Cursor
+GenericName=Cursor Pet
+Comment=A cat that follows the pointer
+Keywords=cat;cursor;pointer;pet;
+Exec="@CMAKE_INSTALL_FULL_BINDIR@/catcursor"
+Icon=catcursor
+Categories=Utility;
+StartupNotify=false
+Actions=settings;
+
+[Desktop Action settings]
+Name=Customize…
+Exec="@CMAKE_INSTALL_FULL_BINDIR@/catcursor" --settings

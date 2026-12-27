@@ -1,0 +1,26 @@
+<RCC>
+  <qresource prefix="/lang">
+    <file alias="en.json">../Languages/en.json</file>
+    <file alias="es.json">../Languages/es.json</file>
+    <file alias="fr.json">../Languages/fr.json</file>
+    <file alias="ja.json">../Languages/ja.json</file>
+    <file alias="zh-Hans.json">../Languages/zh-Hans.json</file>
+  </qresource>
+  <qresource prefix="/sounds">
+    <file alias="tap.wav">../Sounds/tap.wav</file>
+    <file alias="tap2.wav">../Sounds/tap2.wav</file>
+    <file alias="roll.wav">../Sounds/roll.wav</file>
+    <file alias="purr.wav">../Sounds/purr.wav</file>
+    <file alias="fall.wav">../Sounds/fall.wav</file>
+    <file alias="voice-cat.wav">../Sounds/voice-cat.wav</file>
+    <file alias="voice-fox.wav">../Sounds/voice-fox.wav</file>
+    <file alias="voice-bunny.wav">../Sounds/voice-bunny.wav</file>
+    <file alias="voice-bear.wav">../Sounds/voice-bear.wav</file>
+    <file alias="voice-dog.wav">../Sounds/voice-dog.wav</file>
+    <file alias="voice-picture.wav">../Sounds/voice-picture.wav</file>
+  </qresource>
+  <qresource prefix="/">
+    <file alias="cat.vert">res/cat.vert</file>
+    <file alias="cat.frag">res/cat.frag</file>
+  </qresource>
+</RCC>
